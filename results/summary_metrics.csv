@@ -1,0 +1,6 @@
+method,mean_dice,std_dice,mean_iou,std_iou,mean_precision,mean_recall,mean_abs_area_error_pct,mean_hd95_px,mean_centroid_distance_px
+region growing + Otsu,0.8953,0.0320,0.8119,0.0499,0.8667,0.9311,12.6288,18.5513,7.4148
+edge-snapped free contour,0.8647,0.0338,0.7631,0.0504,0.8026,0.9416,17.4647,19.9500,8.8933
+radial active contour,0.8638,0.0559,0.7644,0.0852,0.8319,0.9018,11.2659,21.3394,10.3106
+preprocessed k-means,0.8598,0.0791,0.7622,0.1174,0.8412,0.8883,14.7900,18.0535,10.8433
+ellipse level-set prior,0.8113,0.0184,0.6829,0.0258,0.7049,0.9587,36.1781,21.1802,8.9666

@@ -1,0 +1,7 @@
+case_id,image_path,manual_mask_path,gain,dynamic_range,center_x_px,center_y_px,depth_cm,effective_height_px,mm_per_pixel
+case_01,data/images/case_01.jpg,data/manual_masks/case_01.png,40,115,427.042,225.186,2.4,512,0.046875
+case_02,data/images/case_02.jpg,data/manual_masks/case_02.png,50,115,432.355,201.174,2.4,512,0.046875
+case_03,data/images/case_03.jpg,data/manual_masks/case_03.png,70,115,391.215,293.463,2.4,512,0.046875
+case_04,data/images/case_04.jpg,data/manual_masks/case_04.png,50,90,397.781,281.363,2.4,512,0.046875
+case_05,data/images/case_05.jpg,data/manual_masks/case_05.png,50,115,406.550,284.945,2.4,512,0.046875
+case_06,data/images/case_06.jpg,data/manual_masks/case_06.png,50,145,402.085,284.053,2.4,512,0.046875
